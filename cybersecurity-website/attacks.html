@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Attack Library — CyberGuard</title>
+    <meta name="description"
+        content="Explore 25+ cyber attacks categorized by type. Learn how they work, their impact, and how to defend against them.">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/pages.css">
+    <link rel="icon"
+        href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🛡️</text></svg>">
+</head>
+
+<body>
+    <canvas id="lock-canvas"></canvas>
+    <div class="grid-overlay"></div>
+
+    <nav class="navbar">
+        <div class="nav-inner">
+            <a href="index.html" class="nav-logo">
+                <div class="logo-icon">🛡️</div><span>CyberGuard</span>
+            </a>
+            <div class="nav-links">
+                <a href="index.html">Home</a>
+                <a href="attacks.html" class="active">Attack Library</a>
+                <a href="safety.html">Safety Guide</a>
+                <a href="careers.html">Careers</a>
+                <a href="about.html">About</a>
+            </div>
+            <div class="hamburger"><span></span><span></span><span></span></div>
+        </div>
+    </nav>
+
+    <div class="page-header">
+        <div class="container">
+            <div class="section-label">Threat Encyclopedia</div>
+            <h1>Cyber Attack Library</h1>
+            <p>Explore our comprehensive collection of 25+ cyber attacks. Understand how they work, their real-world
+                impact, and how to protect yourself.</p>
+        </div>
+    </div>
+
+    <section style="padding-top: 0;">
+        <div class="container">
+            <div class="filter-bar reveal">
+                <div class="search-box">
+                    <span class="search-icon">🔍</span>
+                    <input type="text" placeholder="Search attacks..." id="attack-search">
+                </div>
+                <div class="filter-tabs">
+                    <button class="filter-tab active" data-category="all">All</button>
+                    <button class="filter-tab" data-category="network">Network</button>
+                    <button class="filter-tab" data-category="web">Web</button>
+                    <button class="filter-tab" data-category="social-engineering">Social Engineering</button>
+                    <button class="filter-tab" data-category="malware">Malware</button>
+                    <button class="filter-tab" data-category="advanced">Advanced</button>
+                </div>
+            </div>
+            <div class="attacks-grid"></div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-bottom">
+                <p>&copy; 2026 <span>CyberGuard</span> by Uwakwe Chibuike. Built to create awareness.</p>
+                <div class="footer-socials">
+                    <a href="#" title="GitHub">💻</a>
+                    <a href="#" title="Twitter">🐦</a>
+                    <a href="#" title="LinkedIn">💼</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+    <script src="js/attacks.js"></script>
+</body>
+
+</html>

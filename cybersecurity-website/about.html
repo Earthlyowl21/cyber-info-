@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About — CyberGuard</title>
+    <meta name="description"
+        content="CyberGuard is a cybersecurity awareness project by Uwakwe Chibuike, created to educate people about digital threats and safety.">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/pages.css">
+    <link rel="icon"
+        href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🛡️</text></svg>">
+</head>
+
+<body>
+    <canvas id="lock-canvas"></canvas>
+    <div class="grid-overlay"></div>
+
+    <nav class="navbar">
+        <div class="nav-inner">
+            <a href="index.html" class="nav-logo">
+                <div class="logo-icon">🛡️</div><span>CyberGuard</span>
+            </a>
+            <div class="nav-links">
+                <a href="index.html">Home</a>
+                <a href="attacks.html">Attack Library</a>
+                <a href="safety.html">Safety Guide</a>
+                <a href="careers.html">Careers</a>
+                <a href="about.html" class="active">About</a>
+            </div>
+            <div class="hamburger"><span></span><span></span><span></span></div>
+        </div>
+    </nav>
+
+    <div class="about-hero">
+        <div class="container">
+            <div class="section-label">Our Mission</div>
+            <h1>About CyberGuard</h1>
+            <p class="text-muted" style="max-width: 600px; margin: var(--space-md) auto 0; font-size: 1.05rem;">A
+                cybersecurity awareness project dedicated to making the digital world safer for everyone.</p>
+        </div>
+    </div>
+
+    <!-- About Section -->
+    <section style="padding-top: 0;">
+        <div class="container">
+            <div class="about-grid reveal">
+                <div class="about-image">🛡️</div>
+                <div class="about-text">
+                    <h2>Created by Uwakwe Chibuike</h2>
+                    <p>CyberGuard was born from a simple but powerful idea: <strong>everyone deserves to understand the
+                            digital threats they face every day</strong>. As cyber attacks become more sophisticated and
+                        frequent, the gap between attackers' capabilities and ordinary users' awareness continues to
+                        grow.</p>
+                    <p>This project is my contribution to closing that gap. By providing clear, accessible, and
+                        comprehensive information about cyber threats, safety practices, and career opportunities, I aim
+                        to empower individuals and organizations to take control of their digital security.</p>
+                    <p>Whether you're a complete beginner wondering what phishing is, a professional looking to improve
+                        your organization's security posture, or someone considering a career in cybersecurity —
+                        <strong>CyberGuard is built for you</strong>.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Mission Cards -->
+    <section>
+        <div class="container">
+            <div class="section-header reveal">
+                <div class="section-label">Our Goals</div>
+                <h2>What We Stand For</h2>
+            </div>
+            <div class="mission-cards">
+                <div class="card mission-card reveal">
+                    <div class="m-icon">🎓</div>
+                    <h3>Education</h3>
+                    <p>Making cybersecurity knowledge accessible to everyone, regardless of their technical background.
+                        No jargon, just clear explanations.</p>
+                </div>
+                <div class="card mission-card reveal">
+                    <div class="m-icon">🌍</div>
+                    <h3>Awareness</h3>
+                    <p>Raising global awareness about the real dangers of cyber threats and empowering people to protect
+                        themselves online.</p>
+                </div>
+                <div class="card mission-card reveal">
+                    <div class="m-icon">🤝</div>
+                    <h3>Community</h3>
+                    <p>Building a community of security-conscious individuals who can help protect themselves, their
+                        families, and their organizations.</p>
+                </div>
+                <div class="card mission-card reveal">
+                    <div class="m-icon">🚀</div>
+                    <h3>Inspiration</h3>
+                    <p>Inspiring the next generation of cybersecurity professionals by showcasing the diverse and
+                        rewarding career paths available.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Platform Stats -->
+    <section>
+        <div class="container">
+            <div class="stats-grid reveal">
+                <div class="stat-card">
+                    <div class="stat-number" data-count="25" data-suffix="+">0</div>
+                    <div class="stat-label">Attacks Documented</div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-number" data-count="15" data-suffix="+">0</div>
+                    <div class="stat-label">Career Paths</div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-number" data-count="8">0</div>
+                    <div class="stat-label">Safety Categories</div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-number" data-count="100" data-suffix="%">0</div>
+                    <div class="stat-label">Free & Open</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact -->
+    <section>
+        <div class="container">
+            <div class="section-header reveal">
+                <div class="section-label">Get In Touch</div>
+                <h2>Contact Me</h2>
+                <p>Have feedback, suggestions, or want to collaborate? I'd love to hear from you.</p>
+            </div>
+            <div class="contact-section reveal">
+                <!-- 
+                  ✅ HOW TO SET UP EMAIL:
+                  1. Go to https://formspree.io and sign up (free)
+                  2. Click "New Form", give it a name, and set YOUR email address
+                  3. Copy the form endpoint (looks like: https://formspree.io/f/xAbCdEfG)
+                  4. Replace YOUR_FORMSPREE_ENDPOINT below with your endpoint URL
+                -->
+                <form class="contact-form" id="contact-form" action="https://formspree.io/f/xwvnajoo" method="POST">
+                    <div class="form-group">
+                        <label for="name">Your Name</label>
+                        <input type="text" name="name" id="name" placeholder="Enter your name" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="email">Email Address</label>
+                        <input type="email" name="email" id="email" placeholder="Enter your email" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="message">Message</label>
+                        <textarea name="message" id="message" placeholder="Write your message..." required></textarea>
+                    </div>
+                    <button type="submit" class="btn btn-primary" id="submit-btn"
+                        style="width: 100%; justify-content: center;">
+                        Send Message ✉️
+                    </button>
+                    <div id="form-status" style="margin-top: 1rem; text-align: center; display: none;"></div>
+                </form>
+            </div>
+
+            <script>
+                document.getElementById('contact-form').addEventListener('submit', async function (e) {
+                    e.preventDefault();
+                    const form = e.target;
+                    const btn = document.getElementById('submit-btn');
+                    const status = document.getElementById('form-status');
+
+                    // Check if endpoint is configured
+                    if (form.action.includes('YOUR_FORMSPREE_ENDPOINT')) {
+                        status.style.display = 'block';
+                        status.style.color = '#ff9100';
+                        status.innerHTML = '⚠️ Form endpoint not configured yet. See the HTML comments above the form for setup instructions.';
+                        return;
+                    }
+
+                    btn.disabled = true;
+                    btn.textContent = 'Sending...';
+
+                    try {
+                        const response = await fetch(form.action, {
+                            method: 'POST',
+                            body: new FormData(form),
+                            headers: { 'Accept': 'application/json' }
+                        });
+
+                        status.style.display = 'block';
+
+                        if (response.ok) {
+                            status.style.color = '#00e676';
+                            status.innerHTML = '✅ Message sent successfully! I\'ll get back to you soon.';
+                            form.reset();
+                        } else {
+                            const data = await response.json();
+                            status.style.color = '#ff1744';
+                            status.innerHTML = '❌ ' + (data.errors ? data.errors.map(e => e.message).join(', ') : 'Something went wrong. Please try again.');
+                        }
+                    } catch (error) {
+                        status.style.display = 'block';
+                        status.style.color = '#ff1744';
+                        status.innerHTML = '❌ Network error. Please check your connection and try again.';
+                    }
+
+                    btn.disabled = false;
+                    btn.textContent = 'Send Message ✉️';
+                });
+            </script>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-bottom">
+                <p>&copy; 2026 <span>CyberGuard</span> by Uwakwe Chibuike. Built to create awareness.</p>
+                <div class="footer-socials">
+                    <a href="#" title="GitHub">💻</a>
+                    <a href="#" title="Twitter">🐦</a>
+                    <a href="#" title="LinkedIn">💼</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+</body>
+
+</html>

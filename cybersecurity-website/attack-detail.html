@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Attack Details — CyberGuard</title>
+    <meta name="description"
+        content="Deep dive into cyber attack details — how it works, real-world examples, impact, and defense strategies.">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/pages.css">
+    <link rel="icon"
+        href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🛡️</text></svg>">
+</head>
+
+<body>
+    <canvas id="lock-canvas"></canvas>
+    <div class="grid-overlay"></div>
+
+    <nav class="navbar">
+        <div class="nav-inner">
+            <a href="index.html" class="nav-logo">
+                <div class="logo-icon">🛡️</div><span>CyberGuard</span>
+            </a>
+            <div class="nav-links">
+                <a href="index.html">Home</a>
+                <a href="attacks.html" class="active">Attack Library</a>
+                <a href="safety.html">Safety Guide</a>
+                <a href="careers.html">Careers</a>
+                <a href="about.html">About</a>
+            </div>
+            <div class="hamburger"><span></span><span></span><span></span></div>
+        </div>
+    </nav>
+
+    <div class="detail-hero">
+        <div class="container">
+            <div class="detail-breadcrumb">
+                <a href="index.html">Home</a> / <a href="attacks.html">Attack Library</a> / <span
+                    class="detail-category">Loading...</span>
+            </div>
+            <h1 class="detail-title">Loading...</h1>
+            <div class="detail-meta">
+                <span class="detail-severity-badge"></span>
+                <span class="badge badge-info detail-category-badge"></span>
+            </div>
+        </div>
+    </div>
+
+    <section style="padding-top: 0;">
+        <div class="container">
+            <div class="detail-layout">
+                <div class="detail-content">
+                    <section>
+                        <h2>📖 What Is This Attack?</h2>
+                        <p class="detail-description"></p>
+                    </section>
+
+                    <section>
+                        <h2>⚙️ How It Works</h2>
+                        <div class="steps"></div>
+                    </section>
+
+                    <section>
+                        <h2>🌍 Real-World Example</h2>
+                        <p class="detail-realworld"></p>
+                    </section>
+
+                    <section>
+                        <h2>💥 Impact & Risk</h2>
+                        <p class="detail-impact"></p>
+                    </section>
+
+                    <section>
+                        <h2>🛡️ How to Defend Yourself</h2>
+                        <div class="defense-list"></div>
+                    </section>
+                </div>
+
+                <aside class="detail-sidebar">
+                    <div class="card sidebar-card">
+                        <h4>Severity Level</h4>
+                        <div class="severity-visual">
+                            <div class="severity-bar">
+                                <div class="severity-fill" style="width: 0%"></div>
+                            </div>
+                        </div>
+                        <h4>Related Attacks</h4>
+                        <div class="related-attacks"></div>
+                    </div>
+
+                    <div class="card sidebar-card" style="text-align: center; padding: var(--space-xl);">
+                        <p style="color: var(--text-secondary); font-size: 0.9rem; margin-bottom: var(--space-md);">Want
+                            to see all attacks?</p>
+                        <a href="attacks.html" class="btn btn-secondary"
+                            style="width: 100%; justify-content: center;">Browse Full Library</a>
+                    </div>
+                </aside>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-bottom">
+                <p>&copy; 2026 <span>CyberGuard</span> by Uwakwe Chibuike. Built to create awareness.</p>
+                <div class="footer-socials">
+                    <a href="#" title="GitHub">💻</a>
+                    <a href="#" title="Twitter">🐦</a>
+                    <a href="#" title="LinkedIn">💼</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+    <script src="js/attacks.js"></script>
+</body>
+
+</html>

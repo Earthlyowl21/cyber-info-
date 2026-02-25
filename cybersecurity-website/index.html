@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CyberGuard — Your Shield in the Digital World</title>
+  <meta name="description" content="Learn about cybersecurity threats, attacks, safety practices, and career paths. Your comprehensive guide to staying safe online.">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/pages.css">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🛡️</text></svg>">
+</head>
+<body>
+  <canvas id="lock-canvas"></canvas>
+  <div class="grid-overlay"></div>
+
+  <!-- Navigation -->
+  <nav class="navbar">
+    <div class="nav-inner">
+      <a href="index.html" class="nav-logo">
+        <div class="logo-icon">🛡️</div>
+        <span>CyberGuard</span>
+      </a>
+      <div class="nav-links">
+        <a href="index.html" class="active">Home</a>
+        <a href="attacks.html">Attack Library</a>
+        <a href="safety.html">Safety Guide</a>
+        <a href="careers.html">Careers</a>
+        <a href="about.html">About</a>
+      </div>
+      <div class="hamburger">
+        <span></span><span></span><span></span>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Hero Section -->
+  <section class="hero">
+    <div class="container">
+      <div class="hero-content">
+        <div class="hero-label">
+          <span class="dot"></span> Cybersecurity Awareness Platform
+        </div>
+        <h1>Defend Yourself in the Digital Age</h1>
+        <p>Explore the world of cybersecurity — understand threats, master defenses, and discover career opportunities in one of the fastest-growing fields in technology.</p>
+        <div class="hero-buttons">
+          <a href="attacks.html" class="btn btn-primary">🔍 Explore Attacks</a>
+          <a href="safety.html" class="btn btn-secondary">🛡️ Safety Guide</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Stats Section -->
+  <section>
+    <div class="container">
+      <div class="stats-grid reveal">
+        <div class="stat-card">
+          <div class="stat-number" data-count="2365" data-suffix="+">0</div>
+          <div class="stat-label">Cyber Attacks Per Day</div>
+        </div>
+        <div class="stat-card">
+          <div class="stat-number" data-count="10" data-prefix="$" data-suffix="T">0</div>
+          <div class="stat-label">Annual Cybercrime Cost by 2025</div>
+        </div>
+        <div class="stat-card">
+          <div class="stat-number" data-count="25" data-suffix="+">0</div>
+          <div class="stat-label">Attack Types Covered</div>
+        </div>
+        <div class="stat-card">
+          <div class="stat-number" data-count="3500000" data-suffix="">0</div>
+          <div class="stat-label">Unfilled Cyber Jobs Globally</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Featured Threats -->
+  <section>
+    <div class="container">
+      <div class="section-header reveal">
+        <div class="section-label">Trending Threats</div>
+        <h2>Top Cyber Threats You Should Know</h2>
+        <p>These are among the most dangerous and prevalent attacks facing individuals and organizations today.</p>
+      </div>
+      <div class="featured-grid">
+        <div class="card featured-card reveal">
+          <div class="card-icon red">🔐</div>
+          <span class="badge badge-critical">Critical</span>
+          <h3>Ransomware</h3>
+          <p>Malware that encrypts your files and demands payment. Costs businesses billions annually and is growing exponentially.</p>
+          <a href="attack-detail.html?id=ransomware" class="card-link">Learn More →</a>
+        </div>
+        <div class="card featured-card reveal">
+          <div class="card-icon orange">🎣</div>
+          <span class="badge badge-high">High</span>
+          <h3>Phishing</h3>
+          <p>The #1 attack vector. Deceptive emails trick users into revealing passwords and sensitive data. Over 80% of breaches start here.</p>
+          <a href="attack-detail.html?id=phishing" class="card-link">Learn More →</a>
+        </div>
+        <div class="card featured-card reveal">
+          <div class="card-icon purple">💣</div>
+          <span class="badge badge-critical">Critical</span>
+          <h3>Zero-Day Exploits</h3>
+          <p>Attacks using unknown vulnerabilities with no available patches. Used by nation-states and worth millions on the black market.</p>
+          <a href="attack-detail.html?id=zero-day" class="card-link">Learn More →</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Why Section -->
+  <section>
+    <div class="container">
+      <div class="section-header reveal">
+        <div class="section-label">Why It Matters</div>
+        <h2>Why Cybersecurity Awareness Is Critical</h2>
+      </div>
+      <div class="why-grid">
+        <div class="card why-card reveal">
+          <div class="icon-wrap">🌍</div>
+          <h3>Global Impact</h3>
+          <p>Cybercrime damages are projected to reach $10.5 trillion annually by 2025, affecting every industry worldwide.</p>
+        </div>
+        <div class="card why-card reveal">
+          <div class="icon-wrap">👤</div>
+          <h3>Personal Safety</h3>
+          <p>Identity theft affects 1 in 15 people. Understanding threats is your first line of defense against data theft and fraud.</p>
+        </div>
+        <div class="card why-card reveal">
+          <div class="icon-wrap">💼</div>
+          <h3>Career Opportunity</h3>
+          <p>3.5 million cybersecurity jobs remain unfilled globally. It's one of the most in-demand and highest-paying tech fields.</p>
+        </div>
+        <div class="card why-card reveal">
+          <div class="icon-wrap">🏛️</div>
+          <h3>National Security</h3>
+          <p>Critical infrastructure, healthcare, and government systems are constantly targeted by state-sponsored cyber attacks.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA Section -->
+  <section class="cta-section">
+    <div class="container">
+      <div class="cta-box reveal">
+        <h2>Ready to Level Up Your Security?</h2>
+        <p>Dive into our comprehensive attack library, follow our safety guides, and explore careers in cybersecurity.</p>
+        <div style="display: flex; gap: 1rem; justify-content: center; flex-wrap: wrap;">
+          <a href="attacks.html" class="btn btn-primary">Browse All Attacks</a>
+          <a href="careers.html" class="btn btn-secondary">Explore Careers</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="index.html" class="nav-logo">
+            <div class="logo-icon">🛡️</div>
+            <span>CyberGuard</span>
+          </a>
+          <p>Your comprehensive cybersecurity awareness platform. Created by Uwakwe Chibuike to help people understand and defend against digital threats.</p>
+        </div>
+        <div>
+          <h4>Explore</h4>
+          <div class="footer-links">
+            <a href="attacks.html">Attack Library</a>
+            <a href="safety.html">Safety Guide</a>
+            <a href="careers.html">Careers</a>
+            <a href="about.html">About</a>
+          </div>
+        </div>
+        <div>
+          <h4>Top Threats</h4>
+          <div class="footer-links">
+            <a href="attack-detail.html?id=ransomware">Ransomware</a>
+            <a href="attack-detail.html?id=phishing">Phishing</a>
+            <a href="attack-detail.html?id=sql-injection">SQL Injection</a>
+            <a href="attack-detail.html?id=zero-day">Zero-Day</a>
+          </div>
+        </div>
+        <div>
+          <h4>Quick Links</h4>
+          <div class="footer-links">
+            <a href="attack-detail.html?id=ddos">DDoS Attacks</a>
+            <a href="attack-detail.html?id=mitm">Man-in-the-Middle</a>
+            <a href="attack-detail.html?id=xss">XSS</a>
+            <a href="attack-detail.html?id=apt">APT</a>
+          </div>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2026 <span>CyberGuard</span> by Uwakwe Chibuike. Built to create awareness.</p>
+        <div class="footer-socials">
+          <a href="#" title="GitHub">💻</a>
+          <a href="#" title="Twitter">🐦</a>
+          <a href="#" title="LinkedIn">💼</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

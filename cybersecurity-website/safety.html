@@ -1,0 +1,439 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Safety Guide — CyberGuard</title>
+    <meta name="description"
+        content="Essential cybersecurity safety practices and best practices to protect yourself online. Interactive security checklist included.">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/pages.css">
+    <link rel="icon"
+        href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🛡️</text></svg>">
+</head>
+
+<body>
+    <canvas id="lock-canvas"></canvas>
+    <div class="grid-overlay"></div>
+
+    <nav class="navbar">
+        <div class="nav-inner">
+            <a href="index.html" class="nav-logo">
+                <div class="logo-icon">🛡️</div><span>CyberGuard</span>
+            </a>
+            <div class="nav-links">
+                <a href="index.html">Home</a>
+                <a href="attacks.html">Attack Library</a>
+                <a href="safety.html" class="active">Safety Guide</a>
+                <a href="careers.html">Careers</a>
+                <a href="about.html">About</a>
+            </div>
+            <div class="hamburger"><span></span><span></span><span></span></div>
+        </div>
+    </nav>
+
+    <div class="page-header">
+        <div class="container">
+            <div class="section-label">Stay Protected</div>
+            <h1>Cybersecurity Safety Guide</h1>
+            <p>Practical, up-to-date security practices to keep you safe online. Follow these guidelines to
+                significantly reduce your risk of becoming a cyber victim.</p>
+        </div>
+    </div>
+
+    <!-- Interactive Checklist -->
+    <section style="padding-top: 0;">
+        <div class="container">
+            <div class="section-header reveal">
+                <div class="section-label">Your Security Score</div>
+                <h2>Quick Security Checklist</h2>
+                <p>Click each item as you complete it. How secure are you?</p>
+            </div>
+
+            <div class="checklist-progress reveal">
+                <div class="progress-bar-wrap">
+                    <div class="progress-bar">
+                        <div class="progress-fill"></div>
+                    </div>
+                    <div class="progress-text">0/12 completed (0%)</div>
+                </div>
+            </div>
+
+            <div class="checklist-grid">
+                <div class="checklist-item reveal">
+                    <div class="check-box"></div>
+                    <div>
+                        <h4>Using unique passwords</h4>
+                        <p>Each account has a different, strong password</p>
+                    </div>
+                </div>
+                <div class="checklist-item reveal">
+                    <div class="check-box"></div>
+                    <div>
+                        <h4>Password manager enabled</h4>
+                        <p>Using a reputable password manager app</p>
+                    </div>
+                </div>
+                <div class="checklist-item reveal">
+                    <div class="check-box"></div>
+                    <div>
+                        <h4>2FA/MFA activated</h4>
+                        <p>Multi-factor authentication on all important accounts</p>
+                    </div>
+                </div>
+                <div class="checklist-item reveal">
+                    <div class="check-box"></div>
+                    <div>
+                        <h4>Software up to date</h4>
+                        <p>OS, browser, and apps are all current versions</p>
+                    </div>
+                </div>
+                <div class="checklist-item reveal">
+                    <div class="check-box"></div>
+                    <div>
+                        <h4>Antivirus installed</h4>
+                        <p>Real-time protection with automatic updates</p>
+                    </div>
+                </div>
+                <div class="checklist-item reveal">
+                    <div class="check-box"></div>
+                    <div>
+                        <h4>VPN for public Wi-Fi</h4>
+                        <p>Always use VPN when on public networks</p>
+                    </div>
+                </div>
+                <div class="checklist-item reveal">
+                    <div class="check-box"></div>
+                    <div>
+                        <h4>Regular backups</h4>
+                        <p>Important files backed up to external or cloud storage</p>
+                    </div>
+                </div>
+                <div class="checklist-item reveal">
+                    <div class="check-box"></div>
+                    <div>
+                        <h4>Email vigilance</h4>
+                        <p>Checking sender addresses and not clicking suspicious links</p>
+                    </div>
+                </div>
+                <div class="checklist-item reveal">
+                    <div class="check-box"></div>
+                    <div>
+                        <h4>Privacy settings reviewed</h4>
+                        <p>Social media and app privacy settings configured</p>
+                    </div>
+                </div>
+                <div class="checklist-item reveal">
+                    <div class="check-box"></div>
+                    <div>
+                        <h4>Secure browser settings</h4>
+                        <p>Pop-up blocker, HTTPS-only mode enabled</p>
+                    </div>
+                </div>
+                <div class="checklist-item reveal">
+                    <div class="check-box"></div>
+                    <div>
+                        <h4>Device encryption</h4>
+                        <p>Full disk encryption enabled on all devices</p>
+                    </div>
+                </div>
+                <div class="checklist-item reveal">
+                    <div class="check-box"></div>
+                    <div>
+                        <h4>Phishing awareness</h4>
+                        <p>Can identify common phishing tactics and social engineering</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Safety Categories -->
+    <section>
+        <div class="container">
+            <div class="section-header reveal">
+                <div class="section-label">Best Practices</div>
+                <h2>Essential Safety Practices</h2>
+                <p>Expand each category below for detailed, up-to-date security recommendations.</p>
+            </div>
+
+            <div class="accordion-grid">
+                <div class="accordion-item reveal">
+                    <div class="accordion-header">
+                        <span class="acc-icon">🔑</span>
+                        <h3>Password & Authentication Security</h3>
+                        <span class="toggle-icon">▼</span>
+                    </div>
+                    <div class="accordion-body">
+                        <div class="accordion-body-inner">
+                            <p>Passwords remain the primary defense for most accounts. Strong authentication practices
+                                are the foundation of personal cybersecurity.</p>
+                            <ul>
+                                <li>Use passwords that are at least 16 characters long with a mix of upper/lowercase,
+                                    numbers, and symbols</li>
+                                <li>Never reuse passwords across different accounts — a breach on one site shouldn't
+                                    compromise others</li>
+                                <li>Use a reputable password manager (Bitwarden, 1Password, or KeePassXC) to generate
+                                    and store unique passwords</li>
+                                <li>Enable multi-factor authentication (MFA) on every account that supports it —
+                                    prioritize authenticator apps over SMS</li>
+                                <li>Consider using passkeys (FIDO2/WebAuthn) — the newest, most phishing-resistant
+                                    authentication method</li>
+                                <li>Change passwords immediately if a service you use reports a data breach</li>
+                                <li>Use haveibeenpwned.com to check if your credentials have been exposed in known
+                                    breaches</li>
+                                <li>Avoid security questions with easily guessable answers — use random answers stored
+                                    in your password manager</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="accordion-item reveal">
+                    <div class="accordion-header">
+                        <span class="acc-icon">📧</span>
+                        <h3>Email & Phishing Protection</h3>
+                        <span class="toggle-icon">▼</span>
+                    </div>
+                    <div class="accordion-body">
+                        <div class="accordion-body-inner">
+                            <p>Email remains the #1 attack vector for breaking into accounts and organizations. Being
+                                vigilant about email security is critical.</p>
+                            <ul>
+                                <li>Always verify the sender's email address — look for subtle misspellings
+                                    (rnicrosoft.com vs microsoft.com)</li>
+                                <li>Hover over links before clicking to check the actual destination URL</li>
+                                <li>Never open unexpected attachments, especially .exe, .zip, .js, or Office files with
+                                    macros</li>
+                                <li>Be suspicious of urgent or threatening language designed to make you act without
+                                    thinking</li>
+                                <li>Verify unexpected requests for money or sensitive information through a separate
+                                    communication channel</li>
+                                <li>Use email providers with built-in phishing protection (Gmail, Outlook, ProtonMail)
+                                </li>
+                                <li>Report phishing emails to your organization's security team and to the impersonated
+                                    company</li>
+                                <li>Use email aliases or disposable emails for online sign-ups to reduce spam and attack
+                                    surface</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="accordion-item reveal">
+                    <div class="accordion-header">
+                        <span class="acc-icon">🌐</span>
+                        <h3>Network & Browsing Safety</h3>
+                        <span class="toggle-icon">▼</span>
+                    </div>
+                    <div class="accordion-body">
+                        <div class="accordion-body-inner">
+                            <p>Your network connection and browsing habits can expose you to various threats. Secure
+                                browsing practices are essential for daily safety.</p>
+                            <ul>
+                                <li>Always verify HTTPS (padlock icon) before entering any sensitive information on
+                                    websites</li>
+                                <li>Use a VPN (Virtual Private Network) when connecting to public Wi-Fi in cafes,
+                                    airports, or hotels</li>
+                                <li>Keep your browser and all extensions up to date — enable automatic updates</li>
+                                <li>Use a privacy-focused browser like Firefox or Brave, and install uBlock Origin for
+                                    ad/tracker blocking</li>
+                                <li>Enable DNS-over-HTTPS (DoH) in your browser settings for encrypted DNS queries</li>
+                                <li>Secure your home Wi-Fi with WPA3 encryption and a strong, unique password</li>
+                                <li>Disable Wi-Fi auto-connect on your devices to prevent connecting to rogue hotspots
+                                </li>
+                                <li>Use secure DNS providers like 1.1.1.1 (Cloudflare) or 8.8.8.8 (Google) for malware
+                                    filtering</li>
+                                <li>Consider using HTTPS-only mode in your browser to refuse unencrypted connections
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="accordion-item reveal">
+                    <div class="accordion-header">
+                        <span class="acc-icon">📱</span>
+                        <h3>Device & Mobile Security</h3>
+                        <span class="toggle-icon">▼</span>
+                    </div>
+                    <div class="accordion-body">
+                        <div class="accordion-body-inner">
+                            <p>Your devices are the keys to your digital life. Keeping them secure prevents unauthorized
+                                access to your accounts and data.</p>
+                            <ul>
+                                <li>Enable automatic OS and app updates on all devices — patches fix known
+                                    vulnerabilities</li>
+                                <li>Use full disk encryption (BitLocker on Windows, FileVault on Mac, encryption on
+                                    Android/iOS)</li>
+                                <li>Set up biometric locks (fingerprint, face ID) plus a strong PIN/password on mobile
+                                    devices</li>
+                                <li>Only install apps from official stores (Google Play, Apple App Store) and review
+                                    permissions</li>
+                                <li>Revoke app permissions that aren't necessary — does a flashlight app really need
+                                    your contacts?</li>
+                                <li>Enable Find My Device / Find My iPhone for remote locate, lock, and wipe
+                                    capabilities</li>
+                                <li>Use antivirus/anti-malware software with real-time protection on all computers</li>
+                                <li>Disable Bluetooth and NFC when not in use to reduce your attack surface</li>
+                                <li>Regularly review and remove unused apps and browser extensions</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="accordion-item reveal">
+                    <div class="accordion-header">
+                        <span class="acc-icon">🔒</span>
+                        <h3>Privacy & Data Protection</h3>
+                        <span class="toggle-icon">▼</span>
+                    </div>
+                    <div class="accordion-body">
+                        <div class="accordion-body-inner">
+                            <p>Your personal data is valuable. Protecting your privacy reduces the risk of identity
+                                theft, social engineering, and targeted attacks.</p>
+                            <ul>
+                                <li>Review and tighten privacy settings on all social media profiles — limit public
+                                    visibility</li>
+                                <li>Be cautious about what personal information you share online — attackers use OSINT
+                                    for targeted attacks</li>
+                                <li>Use privacy-focused alternatives: Signal for messaging, ProtonMail for email,
+                                    DuckDuckGo for search</li>
+                                <li>Opt out of data broker sites that sell your personal information (use services like
+                                    DeleteMe)</li>
+                                <li>Read privacy policies before creating accounts — understand what data is collected
+                                </li>
+                                <li>Use different email addresses for different purposes (personal, professional,
+                                    shopping)</li>
+                                <li>Enable privacy reports in your browser to see which trackers are being blocked</li>
+                                <li>Consider freezing your credit with the three major bureaus to prevent identity theft
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="accordion-item reveal">
+                    <div class="accordion-header">
+                        <span class="acc-icon">🏠</span>
+                        <h3>Smart Home & IoT Security</h3>
+                        <span class="toggle-icon">▼</span>
+                    </div>
+                    <div class="accordion-body">
+                        <div class="accordion-body-inner">
+                            <p>Smart devices expand your attack surface. Every connected device is a potential entry
+                                point for attackers if not properly secured.</p>
+                            <ul>
+                                <li>Change default usernames and passwords on ALL IoT devices immediately after setup
+                                </li>
+                                <li>Create a separate Wi-Fi network (guest network) specifically for IoT devices</li>
+                                <li>Keep firmware updated on all smart devices — enable automatic updates where possible
+                                </li>
+                                <li>Disable Universal Plug and Play (UPnP) on your router to prevent unauthorized port
+                                    forwarding</li>
+                                <li>Research device security before purchasing — choose manufacturers with a track
+                                    record of security updates</li>
+                                <li>Disable unused features like remote access, cameras, or microphones when not needed
+                                </li>
+                                <li>Monitor your network for unknown connected devices using router admin or network
+                                    scanning apps</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="accordion-item reveal">
+                    <div class="accordion-header">
+                        <span class="acc-icon">💼</span>
+                        <h3>Workplace Security (2025 Best Practices)</h3>
+                        <span class="toggle-icon">▼</span>
+                    </div>
+                    <div class="accordion-body">
+                        <div class="accordion-body-inner">
+                            <p>With remote and hybrid work becoming the norm, securing your work environment is more
+                                important than ever.</p>
+                            <ul>
+                                <li>Always use your company VPN when working remotely or from coffee shops</li>
+                                <li>Lock your screen when stepping away from your computer — even at home (Win+L or
+                                    Cmd+Ctrl+Q)</li>
+                                <li>Never use personal devices for sensitive work unless they are approved and managed
+                                    by IT</li>
+                                <li>Be extra cautious with video conferencing — verify meeting links and use waiting
+                                    rooms</li>
+                                <li>Report suspicious emails, calls, or messages to your IT security team immediately
+                                </li>
+                                <li>Follow your organization's data classification and handling policies</li>
+                                <li>Use company-approved cloud storage — avoid personal Dropbox/Google Drive for work
+                                    files</li>
+                                <li>Be aware of shoulder surfing when working in public spaces — use privacy screens
+                                </li>
+                                <li>Watch out for AI-generated voice cloning and deepfake video calls impersonating
+                                    executives</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="accordion-item reveal">
+                    <div class="accordion-header">
+                        <span class="acc-icon">🤖</span>
+                        <h3>AI & Emerging Threat Safety (2025-2026)</h3>
+                        <span class="toggle-icon">▼</span>
+                    </div>
+                    <div class="accordion-body">
+                        <div class="accordion-body-inner">
+                            <p>As AI evolves rapidly, new threat vectors emerge. Stay ahead of the curve with awareness
+                                of cutting-edge attack methods.</p>
+                            <ul>
+                                <li>Be skeptical of unexpected voice calls — AI can now clone voices with just a few
+                                    seconds of audio</li>
+                                <li>Verify video calls through secondary channels, as deepfake video is becoming
+                                    increasingly realistic</li>
+                                <li>Don't trust AI-generated content implicitly — verify information through multiple
+                                    sources</li>
+                                <li>Be cautious about what you share with AI chatbots — they may retain your data for
+                                    training</li>
+                                <li>Watch for AI-enhanced phishing emails that are grammatically perfect and highly
+                                    personalized</li>
+                                <li>Understand that AI can be used to crack passwords faster — use even longer
+                                    passphrases</li>
+                                <li>Stay informed about AI security regulations and best practices in your industry</li>
+                                <li>Consider the security implications of AI tools you integrate into your workflow</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA -->
+    <section class="cta-section">
+        <div class="container">
+            <div class="cta-box reveal">
+                <h2>Know the Attacks</h2>
+                <p>Understanding threats is half the battle. Explore our comprehensive attack library to learn exactly
+                    what you're defending against.</p>
+                <a href="attacks.html" class="btn btn-primary">📚 Browse Attack Library</a>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-bottom">
+                <p>&copy; 2026 <span>CyberGuard</span> by Uwakwe Chibuike. Built to create awareness.</p>
+                <div class="footer-socials">
+                    <a href="#" title="GitHub">💻</a>
+                    <a href="#" title="Twitter">🐦</a>
+                    <a href="#" title="LinkedIn">💼</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+</body>
+
+</html>
